@@ -1,1 +1,2 @@
-This is from backend.
+
+console.log("Backend application started successfully");
